@@ -25,7 +25,8 @@ We can look at these data as a two-mode affiliation network, where Mode 1 consis
 * JRP Content Analysis CONSOLIDATED FINAL_jour1 (topics)     
 * JRP Content Analysis CONSOLIDATED FINAL_jour2 (types of sources) 
 * JRP Content Analysis CONSOLIDATED FINAL_jour3 (journalistic roles) 
-We added the ordinal number of the nodes in the first column and row.    
+We added the ordinal number of the nodes in the first column and row.      
+
 Then we should create 2 subsets: 
 * vertices 
 * links 
@@ -58,7 +59,8 @@ Our final networks for the analysis would be:
 **2-mode**       
 * jour1.net (topics)    
 * jour2.net (sources)    
-* jour3.net (roles)     
+* jour3.net (roles)        
+
 **1-mode**      
 * TT.net 
 * SS.net 
