@@ -137,7 +137,15 @@ Threshold 1000:
 Threshold 1400:  
 ![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/b22b67eb-ab55-4816-812d-78d5bf1bc1b9)
 
-These are just screen-shots, we have good SVG pictures in the folder. For all pictures, line values are normalized according to Max value. All the nodes are preserved, becoming isolates.        
+These are just screen-shots, we have good SVG pictures in the folder. For all pictures, line values are normalized according to Max value. All the nodes are preserved, becoming isolates.  
+
+### Blockmodeling 
+d5 dissimilarity - dendrogram: 
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/461a9b54-0a80-420e-b3c9-8996a850bbe8)
+We choose to have 4 clusters, close them in Hierarchy       
+Hierarchy - Make Partition    
+Choose original network (N6), partition, 
+      
 
 Our final networks for the analysis would be:       
 **2-mode**       
