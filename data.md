@@ -55,7 +55,7 @@ The idea of the analysis would imply that we create 1-mode networks of co-occure
 We can think of creating some other derived networks, such as TS, RT, etc. 
  
 ### Final networks 
-Our final networks for the analysis would be: 
+Our final networks for the analysis would be:       
 **2-mode**       
 * jour1.net (topics)    
 * jour2.net (sources)    
