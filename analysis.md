@@ -144,16 +144,35 @@ d5 dissimilarity - dendrogram:
 ![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/461a9b54-0a80-420e-b3c9-8996a850bbe8)
 We choose to have 4 clusters, close them in Hierarchy       
 Hierarchy - Make Partition    
-Choose original network (N6), partition, 
-      
+Choose original network (N6), partition, Hierarchical Clustering Permutation [Ward] - > Export as Matrix to EPS> Using Permutation + Partition.     
+Matrix with non-normalized values of lines: 
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/c56ebe93-d0a0-46d6-8356-3ab8517e21b4)
 
-Our final networks for the analysis would be:       
-**2-mode**       
+Matrix with normalized values of lines (by thresholds 300, 700, 1000). 
+```
+6. Sorted lines [Asc Val] in N5 (24)
+==============================================================================
+Lowest value of line:               1.00000000
+Highest value of line:          13462.00000000
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...              300.0000]          163     59.0580          163   59.0580
+ (              300.0000 ...              700.0000]           57     20.6522          220   79.7101
+ (              700.0000 ...             1000.0000]           15      5.4348          235   85.1449
+ (             1000.0000 ...            13462.0000]           41     14.8551          276  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                      276    100.0000
+```
+ 
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/76440fb9-b4c4-40c9-844e-dbaebc438af2)
+   
+## Sources network 
 
 * jour2.net (sources)    
-* jour3.net (roles)        
-
-**1-mode**      
-* TT.net 
 * SS.net 
+
+## Roles network 
+
+* jour3.net (roles)        
 * RR.net  
