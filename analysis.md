@@ -141,7 +141,7 @@ These are just screen-shots, we have good SVG pictures in the folder. For all pi
 
 ### Blockmodeling 
 d5 dissimilarity - dendrogram: 
-![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/461a9b54-0a80-420e-b3c9-8996a850bbe8)
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/461a9b54-0a80-420e-b3c9-8996a850bbe8)         
 We choose to have 4 clusters, close them in Hierarchy       
 Hierarchy - Make Partition    
 Choose original network (N6), partition, Hierarchical Clustering Permutation [Ward] - > Export as Matrix to EPS> Using Permutation + Partition.     
