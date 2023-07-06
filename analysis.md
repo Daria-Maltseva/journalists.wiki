@@ -225,7 +225,7 @@ These would be:
 * DIVERSITYPOINTSOFVIEW
 * DIVERSITYTYPE
 * EXPERTSOURCEUSE
-* WITNESSSOURCE
+* WITNESSSOURCE      
 We will remove them on the next stage      
 
 ### 1-mode network 
