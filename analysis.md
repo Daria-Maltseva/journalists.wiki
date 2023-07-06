@@ -340,8 +340,25 @@ Choose original network, partition, Hierarchical Clustering Permutation [Ward] -
 
 ![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/1e08bb32-a6df-447b-803a-bdf540ea2c6f)
 We will not normalize this matrix as it already looks good. But we moved the cluster of 5 nodes:     
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/11814cf2-816d-44e8-a1a3-91910f85afbe)
 
 ## Roles network 
+### 2-mode network  
+* jour3.net (roles)    
+```
+2-Mode Network.
+Number of vertices (n): 148541
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                410348              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
 
-* jour3.net (roles)        
+2-Mode Network: Rows=148474, Cols=67
+Density [2-Mode] = 0.04125030
+Average Degree = 5.52504696
+```        
 * RR.net  
