@@ -520,6 +520,8 @@ Threshold 1500, counted weighted degree, partition according to roles:
 
 **Shrink network:**      
 ![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/91de4dc4-2946-4af7-a242-29599ac356c2)
+Or better this way, with the nodes describing the clusters preserve at the same places: 
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/317a7b96-b429-4e10-b568-79dafce965ff)
 
 
 ### Blockmodeling 
