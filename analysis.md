@@ -167,10 +167,76 @@ Highest value of line:          13462.00000000
  
 ![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/76440fb9-b4c4-40c9-844e-dbaebc438af2)
    
-## Sources network 
+## Sources networks 
+### 2-mode network 
+Info    
+```
+2-Mode Network.
+Number of vertices (n): 148493
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                410348              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
 
-* jour2.net (sources)    
-* SS.net 
+2-Mode Network: Rows=148474, Cols=19
+Density [2-Mode] = 0.14546158
+Average Degree = 5.52683291
+```
+Indegree -- degrees for sources. Most popular soucres are 
+```
+8. Input Degree of N30 (148493)
+==============================================================================
+Dimension: 148493
+The lowest value:                         0.0000
+The highest value:                    88381.0000
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1    148491                  88381.0000   	DIVERSITYPOINTSOFVIEW	* 
+         2    148490                  70925.0000   	DIVERSITYTYPE	* 
+         3    148475                  57783.0000   	STATEPOLPARTY	
+         4    148485                  23889.0000   	MEDIA	
+         5    148484                  23886.0000   	CITIZEN	
+         6    148492                  23289.0000   	EXPERTUSE	* 
+         7    148476                  20460.0000   	BUSINESSCOMPANY	
+         8    148480                  13228.0000   	HEALTH	
+         9    148486                  11920.0000   	SPORTS	
+        10    148482                  11258.0000   	CIVILSOCIETY	
+        11    148487                  11013.0000   	CELEBERITY	
+        12    148481                  10674.0000   	EDUCATIONAL	
+        13    148493                  10580.0000   	WITNESS	* 
+        14    148477                   8537.0000   	POLICESECURITY	
+        15    148478                   8334.0000   	LEGALCOURT	
+        16    148488                   7995.0000   	ANONYMOUS	
+        17    148489                   4127.0000   	OTHER	
+        18    148479                   2340.0000   	MILITARYDEFENSE	
+        19    148483                   1729.0000   	RELIGIONCHURCH	
+--------------------------------------------------------
+Sum (all values):                    410348.0000
+```
+Though, we have to remove some indicators, as they are not fully correspond to the idea of media "source". 
+These would be: 
+* DIVERSITYPOINTSOFVIEW
+* DIVERSITYTYPE
+* EXPERTSOURCEUSE
+* WITNESSSOURCE
+We will remove them on the next stage      
+
+### 1-mode network 
+SS.net.      
+Arcs to Edges, Deleted loops
+Delete extra indicators     
+Info on network: 
+
+Vizualization: 
+
+Count weighted degree
 
 ## Roles network 
 
