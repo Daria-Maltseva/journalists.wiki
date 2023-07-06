@@ -513,4 +513,42 @@ Highest value of line:          23458.00000000
 ---------------------------------------------------------------------------------------------------
   Total                                                     2195    100.0000
 ```
-Threshold 1000:      
+Threshold 1000, vertices are colored according to partition (roles):     
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/43373b20-4e57-4cf3-aabb-d852e1c88739)
+Threshold 1500, counted weighted degree, partition according to roles: 
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/29a1f32b-2d3d-4716-8183-240d3f3b56bc)
+
+### Blockmodeling 
+**Simple matrix visualization:**        
+Network     
+Partition    
+Partition - Make permutation     
+Save as matrix 
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/b50e09a9-46ad-4e3f-bcfe-ecdc1304fb3d)
+
+**Indirect approach**: 
+dendro: 
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/52a45f03-6ec1-44ac-88e0-5bd3478d3d77)
+Hierarchy> Make Partition     
+Partition - info       
+```
+==============================================================================
+5. From Hierarchy H1 (67)
+==============================================================================
+Dimension: 67
+The lowest value:  1
+The highest value: 3
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1         8   11.9403         8   11.9403 JOURNALISTPOINTOFVIEW
+         2        27   40.2985        35   52.2388 CALLTOACTION
+         3        32   47.7612        67  100.0000 FIRSTPERSON
+ ----------------------------------------------------------------
+       Sum        67  100.0000
+```
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/bb5e81c0-ac5c-4f75-9cd3-481112b8bb0c)
+(exchanged places of clusters 2 and 3)       
+
