@@ -343,6 +343,53 @@ We will not normalize this matrix as it already looks good. But we moved the clu
 ![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/11814cf2-816d-44e8-a1a3-91910f85afbe)
 
 ## Roles network 
+
+### Network of roles and indicators 
+For each indicator, we added the original role, to which it belongs. This would be a 2-mode network `Roles4.net`: 
+```
+Info on 2-Mode Network 2. C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\ANR-Lab General\Projects\Журналисты\Networks\Roles4.net [2-Mode] (73)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 73
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                     0             67
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=6, Cols=67
+Density [2-Mode] = 0.16666667
+Average Degree = 1.83561644
+```
+The number of indicators for each role is the following:
+```
+2. Weak Components of N2 [>=2] (73, comp.=6)
+==============================================================================
+Dimension: 73
+The lowest value:  1
+The highest value: 6
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1         6    8.2192         6    8.2192 INTERVENTIONIST
+         2        31   42.4658        37   50.6849 WATCHDOG
+         3        11   15.0685        48   65.7534 LOYAL-FACILITATOR
+         4         8   10.9589        56   76.7123 SERVICE
+         5         6    8.2192        62   84.9315 INFOTAINMENT
+         6        11   15.0685        73  100.0000 CIVIC
+ ----------------------------------------------------------------
+       Sum        73  100.0000
+```
+This pic can be shown as the model of research: 
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/d8431e3e-fed8-42fb-9e1a-74734f72e269)    
+
+We can use the information on roles also to create partition - file `Roles4.clu`. 
+
 ### 2-mode network  
 * jour3.net (roles)    
 ```
@@ -360,5 +407,6 @@ Number of multiple lines                  0              0
 2-Mode Network: Rows=148474, Cols=67
 Density [2-Mode] = 0.04125030
 Average Degree = 5.52504696
-```        
+```      
+Here I found some problems with the file.       
 * RR.net  
