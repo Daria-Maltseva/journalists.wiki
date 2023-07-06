@@ -393,20 +393,58 @@ We can use the information on roles also to create partition - file `Roles4.clu`
 ### 2-mode network  
 * jour3.net (roles)    
 ```
+Info on 2-Mode Network 3. C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\ANR-Lab General\Projects\Журналисты\Networks\jour3_new.net [2-Mode] (148541)
+==============================================================================
 2-Mode Network.
 Number of vertices (n): 148541
 ----------------------------------------------------------
                                        Arcs          Edges
 ----------------------------------------------------------
-Total number of lines                410348              0
+Total number of lines                573675              0
 ----------------------------------------------------------
 Number of loops                           0              0
 Number of multiple lines                  0              0
 ----------------------------------------------------------
 
 2-Mode Network: Rows=148474, Cols=67
-Density [2-Mode] = 0.04125030
-Average Degree = 5.52504696
+Density [2-Mode] = 0.05766877
+Average Degree = 7.72413004
+```  
+Indegree -- Highest values: 
+```
+1. Input Degree of N3 (148541)
+==============================================================================
+Dimension: 148541
+The lowest value:                         0.0000
+The highest value:                    50297.0000
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1    148478                  50297.0000   QUALIFYINGADJECTIVES
+         2    148476                  42687.0000   INTERPRETATION
+         3    148527                  26850.0000   PERSONALIZATION
+         4    148492                  25868.0000   CRICTICISMOTHER
+         5    148475                  24302.0000   JOURNALISTPOINTOFVIEW
+         6    148493                  23330.0000   CRICTICISMOTHER_A
+         7    148530                  21853.0000   EMOTIONS
+         8    148529                  19274.0000   SENSATIONALISM
+         9    148480                  17113.0000   INFOJUDICIALPROCESS
+        10    148520                  16387.0000   IMPACTONEVERYDAYLIFE
+        11    148535                  15203.0000   LOCALIMPACT
+        12    148523                  13347.0000   CONSUMERINFORMATION
+        13    148538                  13248.0000   CONTEXTUALBACKGROUNDINFO
+        14    148536                  12724.0000   SOCIALCOMMUNITYIMPACT
+        15    148532                  12623.0000   CITIZENREACTIONS
+        16    148486                  11939.0000   DOUBTINGOTHER
+        17    148528                  11802.0000   PRIVATELIFE
+        18    148514                  11331.0000   POSITIVEIMAGE_REC
+        19    148513                  11331.0000   POSITIVEIMAGE
+        20    148481                  11075.0000   INFOJUDICIALPROCESS_A
+        21    148487                  10675.0000   DOUBTINGOTHER_A
 ```      
-Here I found some problems with the file.       
 * RR.net  
+
+
+If we visualize the resulted network, we have a tightly connected tangle, which looks like this: 
