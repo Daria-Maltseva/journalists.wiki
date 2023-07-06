@@ -518,6 +518,10 @@ Threshold 1000, vertices are colored according to partition (roles):
 Threshold 1500, counted weighted degree, partition according to roles: 
 ![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/29a1f32b-2d3d-4716-8183-240d3f3b56bc)
 
+**Shrink network:**      
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/91de4dc4-2946-4af7-a242-29599ac356c2)
+
+
 ### Blockmodeling 
 **Simple matrix visualization:**        
 Network     
@@ -550,5 +554,8 @@ Frequency distribution of cluster values:
        Sum        67  100.0000
 ```
 ![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/bb5e81c0-ac5c-4f75-9cd3-481112b8bb0c)
-(exchanged places of clusters 2 and 3)       
+(exchanged places of clusters 2 and 3)               
+We created the same matrix where the labels of nodes are marked according to partition according to roles. 
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/6a33a22f-a426-4a9c-a35d-8e394a381400)
 
+ 
