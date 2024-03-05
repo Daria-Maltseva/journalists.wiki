@@ -1,0 +1,219 @@
+## Roles network 
+
+### Network of roles and indicators 
+For each indicator, we added the original role, to which it belongs. This would be a 2-mode network `Roles4.net`: 
+```
+Info on 2-Mode Network 2. C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\ANR-Lab General\Projects\Журналисты\Networks\Roles4.net [2-Mode] (73)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 73
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                     0             67
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=6, Cols=67
+Density [2-Mode] = 0.16666667
+Average Degree = 1.83561644
+```
+The number of indicators for each role is the following:
+```
+2. Weak Components of N2 [>=2] (73, comp.=6)
+==============================================================================
+Dimension: 73
+The lowest value:  1
+The highest value: 6
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1         6    8.2192         6    8.2192 INTERVENTIONIST
+         2        31   42.4658        37   50.6849 WATCHDOG
+         3        11   15.0685        48   65.7534 LOYAL-FACILITATOR
+         4         8   10.9589        56   76.7123 SERVICE
+         5         6    8.2192        62   84.9315 INFOTAINMENT
+         6        11   15.0685        73  100.0000 CIVIC
+ ----------------------------------------------------------------
+       Sum        73  100.0000
+```
+This pic can be shown as the model of research: 
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/d8431e3e-fed8-42fb-9e1a-74734f72e269)    
+
+We can use the information on roles also to create partition - file `Roles4.clu`. 
+
+### 2-mode network  
+* jour3.net (roles)    
+```
+Info on 2-Mode Network 3. C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\ANR-Lab General\Projects\Журналисты\Networks\jour3_new.net [2-Mode] (148541)
+==============================================================================
+2-Mode Network.
+Number of vertices (n): 148541
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Total number of lines                573675              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+2-Mode Network: Rows=148474, Cols=67
+Density [2-Mode] = 0.05766877
+Average Degree = 7.72413004
+```  
+Indegree -- Highest values: 
+```
+1. Input Degree of N3 (148541)
+==============================================================================
+Dimension: 148541
+The lowest value:                         0.0000
+The highest value:                    50297.0000
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1    148478                  50297.0000   QUALIFYINGADJECTIVES
+         2    148476                  42687.0000   INTERPRETATION
+         3    148527                  26850.0000   PERSONALIZATION
+         4    148492                  25868.0000   CRICTICISMOTHER
+         5    148475                  24302.0000   JOURNALISTPOINTOFVIEW
+         6    148493                  23330.0000   CRICTICISMOTHER_A
+         7    148530                  21853.0000   EMOTIONS
+         8    148529                  19274.0000   SENSATIONALISM
+         9    148480                  17113.0000   INFOJUDICIALPROCESS
+        10    148520                  16387.0000   IMPACTONEVERYDAYLIFE
+        11    148535                  15203.0000   LOCALIMPACT
+        12    148523                  13347.0000   CONSUMERINFORMATION
+        13    148538                  13248.0000   CONTEXTUALBACKGROUNDINFO
+        14    148536                  12724.0000   SOCIALCOMMUNITYIMPACT
+        15    148532                  12623.0000   CITIZENREACTIONS
+        16    148486                  11939.0000   DOUBTINGOTHER
+        17    148528                  11802.0000   PRIVATELIFE
+        18    148514                  11331.0000   POSITIVEIMAGE_REC
+        19    148513                  11331.0000   POSITIVEIMAGE
+        20    148481                  11075.0000   INFOJUDICIALPROCESS_A
+        21    148487                  10675.0000   DOUBTINGOTHER_A
+```      
+### 1-mode network 
+* RR.net  
+Removed loops, arcs to edges 
+```
+7. Bidirected Arcs to Edges (MAX) of N6 (67)
+==============================================================================
+Number of vertices (n): 67
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              0              7
+Number of lines with value#1              0           2188
+----------------------------------------------------------
+Total number of lines                     0           2195
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density1 [loops allowed]    = 0.97794609
+Density2 [no loops allowed] = 0.99276346
+Average Degree = 65.52238806
+```
+If we visualize the resulted network, we have a tightly connected tangle, which looks like this: 
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/77b80801-9c63-4c2f-a3d2-54503117bfdf)
+
+We will need to **remove some links** according to the distribution of line values:  
+```
+==============================================================================
+7. Bidirected Arcs to Edges (MAX) of N6 (67)
+==============================================================================
+Lowest value of line:               1.00000000
+Highest value of line:          23458.00000000
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                1.0000]            7      0.3189            7    0.3189
+ (                1.0000 ...              809.8621]         1623     73.9408         1630   74.2597
+ (              809.8621 ...             1618.7241]          250     11.3895         1880   85.6492
+ (             1618.7241 ...             2427.5862]          116      5.2847         1996   90.9339
+ (             2427.5862 ...             3236.4483]           71      3.2346         2067   94.1686
+ (             3236.4483 ...             4045.3103]           39      1.7768         2106   95.9453
+ (             4045.3103 ...             4854.1724]           24      1.0934         2130   97.0387
+ (             4854.1724 ...             5663.0345]           22      1.0023         2152   98.0410
+ (             5663.0345 ...             6471.8966]           16      0.7289         2168   98.7699
+ (             6471.8966 ...             7280.7586]            6      0.2733         2174   99.0433
+ (             7280.7586 ...             8089.6207]            3      0.1367         2177   99.1800
+ (             8089.6207 ...             8898.4828]            2      0.0911         2179   99.2711
+ (             8898.4828 ...             9707.3448]            3      0.1367         2182   99.4077
+ (             9707.3448 ...            10516.2069]            3      0.1367         2185   99.5444
+ (            10516.2069 ...            11325.0690]            3      0.1367         2188   99.6811
+ (            11325.0690 ...            12133.9310]            1      0.0456         2189   99.7267
+ (            12133.9310 ...            12942.7931]            1      0.0456         2190   99.7722
+ (            12942.7931 ...            13751.6552]            2      0.0911         2192   99.8633
+ (            13751.6552 ...            14560.5172]            0      0.0000         2192   99.8633
+ (            14560.5172 ...            15369.3793]            0      0.0000         2192   99.8633
+ (            15369.3793 ...            16178.2414]            0      0.0000         2192   99.8633
+ (            16178.2414 ...            16987.1035]            0      0.0000         2192   99.8633
+ (            16987.1035 ...            17795.9655]            1      0.0456         2193   99.9089
+ (            17795.9655 ...            18604.8276]            0      0.0000         2193   99.9089
+ (            18604.8276 ...            19413.6897]            0      0.0000         2193   99.9089
+ (            19413.6897 ...            20222.5517]            0      0.0000         2193   99.9089
+ (            20222.5517 ...            21031.4138]            0      0.0000         2193   99.9089
+ (            21031.4138 ...            21840.2759]            0      0.0000         2193   99.9089
+ (            21840.2759 ...            22649.1379]            0      0.0000         2193   99.9089
+ (            22649.1379 ...            23458.0000]            2      0.0911         2195  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                     2195    100.0000
+```
+Threshold 1000, vertices are colored according to partition (roles):     
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/43373b20-4e57-4cf3-aabb-d852e1c88739)
+Threshold 1500, counted weighted degree, partition according to roles: 
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/29a1f32b-2d3d-4716-8183-240d3f3b56bc)
+
+**Shrink network:**      
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/91de4dc4-2946-4af7-a242-29599ac356c2)
+Or better this way, with the nodes describing the clusters preserve at the same places: 
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/317a7b96-b429-4e10-b568-79dafce965ff)
+
+
+### Blockmodeling 
+**Simple matrix visualization:**        
+Network     
+Partition    
+Partition - Make permutation     
+Save as matrix 
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/b50e09a9-46ad-4e3f-bcfe-ecdc1304fb3d)
+
+**Indirect approach**: 
+dendro: 
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/52a45f03-6ec1-44ac-88e0-5bd3478d3d77)
+Hierarchy> Make Partition     
+Partition - info       
+```
+==============================================================================
+5. From Hierarchy H1 (67)
+==============================================================================
+Dimension: 67
+The lowest value:  1
+The highest value: 3
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1         8   11.9403         8   11.9403 JOURNALISTPOINTOFVIEW
+         2        27   40.2985        35   52.2388 CALLTOACTION
+         3        32   47.7612        67  100.0000 FIRSTPERSON
+ ----------------------------------------------------------------
+       Sum        67  100.0000
+```
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/bb5e81c0-ac5c-4f75-9cd3-481112b8bb0c)
+(exchanged places of clusters 2 and 3)               
+We created the same matrix where the labels of nodes are marked according to partition according to roles. 
+![image](https://github.com/Daria-Maltseva/journalists/assets/40298662/6a33a22f-a426-4a9c-a35d-8e394a381400)
+
+ 
