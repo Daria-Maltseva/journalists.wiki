@@ -4,7 +4,7 @@
 - переименовать все сети в формате "с1_Argentina", используя сопроводительный файл с кодами "JRP_Codes".     
 - по каждому файлу представить информацию по сети в формате отчета Pajek: 
 ```
-Info on 2-Mode Network 2. C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\ANR-Lab General\Projects\Журналисты\Networks\Networks 2\c1 (2).net [2-Mode] (5412)
+Info on 2-Mode Network 2. C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\ANR-Lab General\Projects\Журналисты\Networks\Networks 2\c1.net [2-Mode] (5412)
 ==============================================================================
 2-Mode Network.
 Number of vertices (n): 5412
