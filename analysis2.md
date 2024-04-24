@@ -51,7 +51,7 @@ Network - 2-mode Network - Transpose 2-mode
 
 4. Перемножаем сети      
 ```
-Networks - Multiply Networks - Result is a 1-mode& - Yes
+Networks - Multiply Networks - Result is a 1-mode? - Yes
 ```
 5. Смотрим на результат      
 ```
