@@ -6,6 +6,6 @@ Welcome to the journalists wiki!
 [[Results|results]] -- Presentations and publications    
 
 # Analysis by countries and media sources 
-[[Data|data2]] -- Data and network creation      
+[[Data|data2]] -- Data for network creation      
 [[Networks creation|netcreate]] -- Network creation      
 [[Network analysis|analysis2]] -- Network analysis   
