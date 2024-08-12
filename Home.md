@@ -7,4 +7,5 @@ Welcome to the journalists wiki!
 
 # Analysis by countries and media sources 
 [[Data|data2]] -- Data and network creation      
-[[Networks creation|netcreate]] -- Network analysis   
+[[Networks creation|netcreate]] -- Network creation
+[[Network analysis|analysis2]] -- Network analysis   
