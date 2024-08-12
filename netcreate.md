@@ -85,3 +85,5 @@ Network - Info - Line Values
 Результат работы:        
 1. Архив 1-mode сетей (37 + 4),           
 2. Таблица Excel с информаций по каждой одномодальной сети (General Info + Line Values распределение).        
+
+Полученные сети и файлы лежат в папке `ANR-Lab General\Projects\Журналисты\Networks\Networks 2\1-mode`. 
