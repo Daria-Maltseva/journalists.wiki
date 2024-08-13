@@ -675,6 +675,7 @@ Frequency distribution of cluster values:
        Sum        44  100.0000
 ```
 ### Results 
+Indirect blockmodeling:     
 `01_Matrix d5_2.eps` --> `01_Matrix_D5_color.png`    
 ![01_Matrix_D5_color](https://github.com/user-attachments/assets/58d147aa-2171-430c-ab6e-fcc6d8cda3d2)
 
