@@ -677,3 +677,7 @@ Frequency distribution of cluster values:
 ### Results 
 `01_Matrix d5_2.eps` --> `01_Matrix_D5_color.png`    
 ![01_Matrix_D5_color](https://github.com/user-attachments/assets/58d147aa-2171-430c-ab6e-fcc6d8cda3d2)
+
+`01_Matrix_d6` --> `01_Matrix_D6_color.png`
+![01_Matrix_D6_color](https://github.com/user-attachments/assets/7f822802-5be9-4242-9b69-2263a5e2187b)
+
