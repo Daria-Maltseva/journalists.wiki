@@ -488,7 +488,6 @@ Final Error Matrix:
 Final error = 170.000
 ```
 Compare: 
-```
 * Choose partition from Hierarchy 
 * Choose Optimized BlockModel 
 * Partitions -- Info 
