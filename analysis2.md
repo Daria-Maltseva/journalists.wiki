@@ -1063,4 +1063,5 @@ create a matrix display of the network (matrix2.pdf) using partition and permuta
 Picture will be here: 
 ![image](https://github.com/user-attachments/assets/70b398c5-e4d4-447c-8718-54331a0d1799)
 
+![On1_Matrix_d5_optimized_reordered](https://github.com/user-attachments/assets/f19b98de-39c9-4912-ae73-d9a475df11bd)
 
