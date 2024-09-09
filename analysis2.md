@@ -674,11 +674,391 @@ Frequency distribution of cluster values:
  ----------------------------------------------------------------
        Sum        44  100.0000
 ```
-### Results 
+### Results - 1 
 Indirect blockmodeling:     
 `01_Matrix d5_2.eps` --> `01_Matrix_D5_color.png`    
 ![01_Matrix_D5_color](https://github.com/user-attachments/assets/58d147aa-2171-430c-ab6e-fcc6d8cda3d2)
 
 `01_Matrix_d6` --> `01_Matrix_D6_color.png`
 ![01_Matrix_D6_color](https://github.com/user-attachments/assets/7f822802-5be9-4242-9b69-2263a5e2187b)
+
+### Results - 2 
+Optimized partition 
+
+```
+FIRST: take a partition (clustering) C1 and transform it into a hierarchy
+Partition/Make hierarchy [yes, no]
+open the hierarchy (double click on the field) and using Edit/Push Up/Down change the order of clusters. Using Edit/Change type make a new partition and permutation
+Hierarchy/Make partition
+Hierarchy/Make permutation
+create a matrix display of the network (matrix2.pdf) using partition and permutation.
+```
+Picture will be here: 
+
+![image](https://github.com/user-attachments/assets/66383939-8dd4-44bf-9ce1-52afff23c3d0)
+
+
+## Online media 
+### Preparation 
+```
+9. C:\Users\d_mal\YandexDisk-dmaltseva@hse.ru\ANR-Lab General\Projects\Журналисты\Networks\Networks 2\1-mode\1-mode_Media sources\1-mode_Media sources\01_online.net (44)
+==============================================================================
+Number of vertices (n): 44
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1              4              0
+Number of lines with value#1           1930              0
+----------------------------------------------------------
+Total number of lines                  1934              0
+----------------------------------------------------------
+Number of loops                          44              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
+
+Density [loops allowed] = 0.99896694
+Average Degree = 87.90909091
+```
+Get loops -- the number of observations each indicator was mentioned in: 
+```
+2. Loops from N9 (44)
+==============================================================================
+Dimension: 44
+The lowest value:                       251.0000
+The highest value:                    21333.0000
+
+Highest values: 
+
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1         4                  21333.0000   V018d.QUALIFYINGADJECTIVES
+         2         2                  17572.0000   V018b.INTERPRETATION
+         3        30                  13317.0000   V022a.PERSONALIZATION
+         4        10                  11181.0000   V019e.CRICTICISMOTHER
+         5         1                  11129.0000   V018a.JOURNALISTPOINTOFVIEW
+         6        33                  10326.0000   V022d.EMOTIONS
+         7        32                   9625.0000   V022c.SENSATIONALISM
+         8        24                   6963.0000   V021a.IMPACTONEVERYDAYLIFE
+         9         6                   6914.0000   V019a.INFOJUDICIALPROCESS
+        10        27                   6177.0000   V021d.CONSUMERINFORMATION
+        11        31                   6119.0000   V022b.PRIVATELIFE
+        12        38                   6038.0000   V023d.LOCALIMPACT
+        13        41                   5878.0000   V023g.CONTEXTUALBACKGROUNDINFO
+        14         8                   4946.0000   V019c.DOUBTINGOTHER
+        15        39                   4726.0000   V023e.SOCIALCOMMUNITYIMPACT
+        16        35                   4693.0000   V023a.CITIZENREACTIONS
+        17        18                   4419.0000   V010c.POSITIVEIMAGE
+        18        26                   3393.0000   V021c.TIPSANDADVICE2
+        19        13                   3305.0000   V019h.EXTERNALINVESTIGATION
+        20        12                   3186.0000   V019g.UNCOVERINGOTHER
+        21         5                   3015.0000   V018e.FIRSTPERSON
+        22        36                   2748.0000   V023b.CITIZENDEMAND
+        23        34                   2641.0000   V022e.MORBIDITY
+        24        28                   2438.0000   V021e.CONSUMERADVICE
+        25        43                   2391.0000   V023i.INFOCITIZENACTIVITIES
+        26         9                   2318.0000   V019d.CRITICISMJOURNALIST
+        27         7                   2266.0000   V019b.DOUBTINGJOURNALIST
+        28         3                   2118.0000   V018c.CALLTOACTION
+        29        25                   2043.0000   V021b.TIPSANDADVICE1
+        30        40                   2031.0000   V023f.EDUCATINGONDUTIESANDRIGHTS
+        31        16                   1979.0000   V010a.DEFENSEACTIVITIES
+        32        37                   1860.0000   V023c.CREDIBILITYOFCITIZENS
+        33        19                   1308.0000   V010d.PROGRESSSUCESS
+        34        22                   1115.0000   V010g.PROMOTIONOFTHECOUNTRY
+        35        21                    935.0000   V010f.NATIONALTRIUMPHS
+        36        11                    930.0000   V019f.UNCOVERINGJOURNALIST
+        37        17                    871.0000   V010b.DEFENSEPOLICIES
+        38        20                    733.0000   V010e.COMPARISONTOOTHERCOUNTRIES
+        39        14                    718.0000   V019i.INVESTIGATIVEREPORTING
+        40        29                    646.0000   V021f.PERSONALASSISTANCE
+        41        42                    603.0000   V023h.CITIZENQUESTIONS
+        42        44                    528.0000   V023j.SUPPORTOFCITIZENMOVEMENTS
+        43        23                    332.0000   V010h.PATRIOTISM
+        44        15                    251.0000   V019j.CONFLICT
+--------------------------------------------------------
+Sum (all values):                    198058.0000
+``` 
+Remove loops     
+Arcs to edges [MAX] or [MIN] (in this case, they are equivalent)     
+Line values     
+```
+11. Bidirected Arcs to Edges (MAX) of N10 (44)
+==============================================================================
+Lowest value of line:               1.00000000
+Highest value of line:           9529.00000000
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                1.0000]            2      0.2116            2    0.2116
+ (                1.0000 ...             1059.6667]          827     87.5132          829   87.7249
+ (             1059.6667 ...             2118.3333]           78      8.2540          907   95.9788
+ (             2118.3333 ...             3177.0000]           21      2.2222          928   98.2011
+ (             3177.0000 ...             4235.6667]            7      0.7407          935   98.9418
+ (             4235.6667 ...             5294.3333]            4      0.4233          939   99.3651
+ (             5294.3333 ...             6353.0000]            3      0.3175          942   99.6825
+ (             6353.0000 ...             7411.6667]            1      0.1058          943   99.7884
+ (             7411.6667 ...             8470.3333]            1      0.1058          944   99.8942
+ (             8470.3333 ...             9529.0000]            1      0.1058          945  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                      945    100.0000
+```
+Normalize by Max 
+```
+12. Normalize line values of N11 according to their Max (44)
+==============================================================================
+Lowest value of line:               0.00010494
+Highest value of line:              1.00000000
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                0.0001]            0      0.0000            0    0.0000
+ (                0.0001 ...                0.1112]          829     87.7249          829   87.7249
+ (                0.1112 ...                0.2223]           78      8.2540          907   95.9788
+ (                0.2223 ...                0.3334]           20      2.1164          927   98.0952
+ (                0.3334 ...                0.4445]            8      0.8466          935   98.9418
+ (                0.4445 ...                0.5556]            4      0.4233          939   99.3651
+ (                0.5556 ...                0.6667]            3      0.3175          942   99.6825
+ (                0.6667 ...                0.7778]            1      0.1058          943   99.7884
+ (                0.7778 ...                0.8889]            1      0.1058          944   99.8942
+ (                0.8889 ...                1.0000]            1      0.1058          945  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                      945    100.0000
+```
+Then we should remove some lines with low values. By trying different thresholds, I decided to choose 0.05 (5% of links) -- as in Print media.      
+Remove -- Lines with value -- Lower than 0.05   
+```
+13. Removed lines with values lower than 0.0500 in N12 (44)
+==============================================================================
+Lowest value of line:               0.05037255
+Highest value of line:              1.00000000
+
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                0.0504]            0      0.0000            0    0.0000
+ (                0.0504 ...                0.1559]          191     74.9020          191   74.9020
+ (                0.1559 ...                0.2614]           37     14.5098          228   89.4118
+ (                0.2614 ...                0.3669]           11      4.3137          239   93.7255
+ (                0.3669 ...                0.4724]            8      3.1373          247   96.8627
+ (                0.4724 ...                0.5779]            2      0.7843          249   97.6471
+ (                0.5779 ...                0.6835]            4      1.5686          253   99.2157
+ (                0.6835 ...                0.7890]            0      0.0000          253   99.2157
+ (                0.7890 ...                0.8945]            1      0.3922          254   99.6078
+ (                0.8945 ...                1.0000]            1      0.3922          255  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                      255    100.0000
+```
+This network we use for blockmodeling. 
+
+### Blockmodeling indirect      
+We use indirect approach.    
+```
+Cluster -- Create complete cluster 
+Operations -- Network + Cluster - Dissimilarity -- Network Based -- d5 - Corrected Euclidean-like dissimilarity   
+```   
+We choose this dissimilarity as it considers also the values of lines.    
+Dendrograms is created:     
+d5    
+![image](https://github.com/user-attachments/assets/7ba9c01b-73f1-4b32-a6db-3c205acebd1c)
+
+Lets have a look at the matrices which are created based on these dendrograms.     
+At first, we close clusters in Hierarchies. 
+d5:    
+![image](https://github.com/user-attachments/assets/dba68884-0b5d-49db-87c7-52edd62e6e58)
+```
+Hierarchy -- Make partition     
+Hierarchy -- Make permutation (as we changed the orders of clusters, pushed up the cluster of 2 nodes) 
+```
+Then we need to create network for better visualization:     
+Choose network with removed lines at 0.05     
+Recode line values (based on the distribution)     
+```
+Network - Create new network - Transform - Line values - Recode [0.075 0.15 0.2]
+```
+Frequencies of lines: 
+```
+         Line Values                                   Frequency       Freq%      CumFreq  CumFreq%
+---------------------------------------------------------------------------------------------------
+ (                       ...                0.0750]           75     29.4118           75   29.4118
+ (                0.0750 ...                0.1500]          107     41.9608          182   71.3725
+ (                0.1500 ...                0.2000]           27     10.5882          209   81.9608
+ (                0.2000 ...                1.0000]           46     18.0392          255  100.0000
+---------------------------------------------------------------------------------------------------
+  Total                                                      255    100.0000
+```
+And make matrix for d5 index: 
+```     
+File -- Network -- Export as Matrix to EPS -- Using Partition and Permutation 
+```
+![image](https://github.com/user-attachments/assets/6498bff7-81d5-4471-abdd-57c03d7881c2)
+
+**Check the results:** 
+We can optimize partitions with the direct blockmodeling approach:   
+* Choose network with removed lines  - 13. Online media - Removed lines with values lower than 0.0500 in N12 (44) 
+* Choose partition for d5 - 4. From Hierarchy H3 (44):   
+```
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1         3    6.8182         3    6.8182 V018a.JOURNALISTPOINTOFVIEW
+         2         9   20.4545        12   27.2727 V018c.CALLTOACTION
+         3        13   29.5455        25   56.8182 V019a.INFOJUDICIALPROCESS
+         4         5   11.3636        30   68.1818 V019e.CRICTICISMOTHER
+         5        14   31.8182        44  100.0000 V019f.UNCOVERINGJOURNALIST
+ ----------------------------------------------------------------
+       Sum        44  100.0000
+```
+```
+Network> Create Partition> Blockmodeling∗ - Optimize Partition - Structural Equivalence - RUN – Standard
+```
+Result: 
+```
+Blockmodeling using network: 13. Online media - Removed lines with values lower than 0.0500 in N12 (44)
+------------------------------------------------------------------------------
+Model2 description: Structural Equivalence
+------------------------------------------------------------------------------
+
+Image matrix definition:
+
+                   1                2                3                4                5
+----------------------------------------------------------------------------------------
+ 1:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 2:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 3:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 4:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+ 5:        [ -  com]        [ -  com]        [ -  com]        [ -  com]        [ -  com]
+
+Image matrix penalties:
+
+                   1                2                3                4                5
+----------------------------------------------------------------------------------------
+ 1:                1                1                1                1                1
+ 2:                1                1                1                1                1
+ 3:                1                1                1                1                1
+ 4:                1                1                1                1                1
+ 5:                1                1                1                1                1
+
+
+Initial Image Matrix: 
+
+         1   2   3   4   5
+     1  com com com com  - 
+     2  com  -   -   -   - 
+     3  com  -  com com  - 
+     4  com  -  com com  - 
+     5   -   -   -   -   - 
+
+
+Initial Error Matrix: 
+
+           1    2    3    4    5
+     1     0    1    1    0   12
+     2     1    8   16   20    3
+     3     1   16   56   13    4
+     4     0   20   13    0    1
+     5    12    3    4    1    2
+
+Initial error = 208.000
+
+
+Final Image Matrix: 
+
+         1   2   3   4   5
+     1  com com com com  - 
+     2  com  -   -  com  - 
+     3  com  -  com com  - 
+     4  com com com com  - 
+     5   -   -   -   -   - 
+
+
+Final Error Matrix: 
+
+           1    2    3    4    5
+     1     0    4    7    0   23
+     2     4   14   14    2    6
+     3     7   14    6    0    8
+     4     0    2    0    0    1
+     5    23    6    8    1    8
+
+Final error = 158.000
+```
+By default, Pajek does not take into consideration line values.     
+```
+5. Optimized BlockModel [Structural Equivalence] of N13 using C4 [1] (44)
+==============================================================================
+Dimension: 44
+The lowest value:  1
+The highest value: 5
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1         5   11.3636         5   11.3636 V018a.JOURNALISTPOINTOFVIEW
+         2         9   20.4545        14   31.8182 V018e.FIRSTPERSON
+         3         9   20.4545        23   52.2727 V019c.DOUBTINGOTHER
+         4         3    6.8182        26   59.0909 V019e.CRICTICISMOTHER
+         5        18   40.9091        44  100.0000 V018c.CALLTOACTION
+ ----------------------------------------------------------------
+       Sum        44  100.0000
+```
+
+Now we need to compare the obtained partitions - initial and done by the model:     
+* Select Initial partition     
+* Select New partition (Optimized)     
+```
+Partitions> Info> Cramer’s V, Rajski, Adjusted Rand Index
+```
+Result: 
+```
+Cramer's V, Rajski, Adjusted Rand Index
+==============================================================================
+Rows:    4. From Hierarchy H3 (44)
+Columns: 5. Optimized BlockModel [Structural Equivalence] of N13 using C4 [1] (44)
+
+Crosstabs
+
+          |         1         2         3         4         5|      Total
+-------------------------------------------------------------------------
+         1|         3         0         0         0         0|          3
+         2|         0         5         0         0         4|          9
+         3|         1         3         9         0         0|         13
+         4|         1         1         0         3         0|          5
+         5|         0         0         0         0        14|         14
+-------------------------------------------------------------------------
+     Total|         5         9         9         3        18|         44
+
+
+Warning: 23 cells (92.00%) have expected frequencies less than 5!
+         The minimum expected cell frequency is 0.20!
+---------------------------------------------------------------------
+Chi-Square: 98.20900285
+Cramer's V: 0.74699779
+--------------------------------
+Rajski(C1 <-> C2): 0.49102892
+Rajski(C1 -> C2): 0.66646804
+Rajski(C1 <- C2): 0.65100229
+--------------------------------
+Adjusted Rand Index: 0.56108520
+--------------------------------
+```
+Lets draw matrix using d5 index and optimized partition:     
+* Choose partition Optimized 
+* Partition - Make Permutation 
+* Network with recoded line values 
+
+![image](https://github.com/user-attachments/assets/656f91fd-b47f-44a8-b8fd-3146e337b0e5)
+
+### Results 
+Optimized partition 
+
+```
+take a partition (clustering) C1 and transform it into a hierarchy
+Partition/Make hierarchy [yes, no]
+open the hierarchy (double click on the field) and using Edit/Push Up/Down change the order of clusters. Using Edit/Change type make a new partition and permutation
+Hierarchy/Make partition
+Hierarchy/Make permutation
+create a matrix display of the network (matrix2.pdf) using partition and permutation.
+```
+Picture will be here: 
+![image](https://github.com/user-attachments/assets/70b398c5-e4d4-447c-8718-54331a0d1799)
+
 
